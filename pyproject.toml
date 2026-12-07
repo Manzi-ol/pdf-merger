@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manzi-pdf-merger"
+version = "0.1.0"
+description = "Project #25 - Manzi's 100 GitHub Projects Roadmap"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Manzi Olivier", email = "manzi.dior@gmail.com" }]
+keywords = ["cli", "python", "manzi-olivier"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+dependencies = ["pypdf>=4.2,<6"]
+
+[project.scripts]
+pdf-merger = "pdf_merger:main"
+
+[project.urls]
+Homepage = "https://github.com/Manzi-ol/pdf-merger"
+Releases = "https://github.com/Manzi-ol/pdf-merger/releases"
+
+[tool.setuptools]
+py-modules = ["pdf_merger"]
